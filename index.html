@@ -8,10 +8,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
- --page:light-dark(#f8f9fa,#121417);--paper:light-dark(#ffffff,#191c20);--ink:light-dark(#181b1f,#eceff2);--sub:light-dark(#5c646d,#9aa2ac);
- --line:light-dark(#e3e7eb,#2c3138);--line2:light-dark(#c5cdd6,#3e454f);--hd:light-dark(#f2f4f7,#20252b);--soft:light-dark(#fafafa,#1e2227);
- --board:light-dark(#ffffff,#191c20);--board2:light-dark(#334155,#cbd5e1);--chalk:light-dark(#181b1f,#eceff2);--yel:light-dark(#e6b325,#eab308);--sel:light-dark(#fffbeb,#3b3314);
- --red:light-dark(#c92a2a,#ff7b86);--off:light-dark(#aeb6bf,#5c646e);
+ --page:light-dark(#efeee9,#121417);--paper:light-dark(#fcfbf8,#191c20);--ink:light-dark(#24292f,#eceff2);--sub:light-dark(#636b75,#9aa2ac);
+ --line:light-dark(#dcdfe4,#2c3138);--line2:light-dark(#bcc4ce,#3e454f);--hd:light-dark(#e7eaee,#20252b);--soft:light-dark(#f6f4ef,#1e2227);
+ --board:light-dark(#f7f5ef,#191c20);--board2:light-dark(#475569,#cbd5e1);--chalk:light-dark(#24292f,#eceff2);--accent:light-dark(#c86d85,#e58ba3);--yel:light-dark(#deb034,#eab308);--sel:light-dark(#fdf2f5,#38262d);
+ --red:light-dark(#c92a2a,#ff7b86);--off:light-dark(#a4aeb8,#5c646e);
  --c0:light-dark(#3b73b9,#79a8e6);--c1:light-dark(#d66843,#f0936f);--c2:light-dark(#3b8c6e,#6fc79c);--c3:light-dark(#7d5bb0,#b493e0);
  --c4:light-dark(#c29222,#e2bb57);--c5:light-dark(#c45382,#eb88b0);--c6:light-dark(#358da0,#6cc3d3);--c7:light-dark(#6c7c32,#aebb63)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -21,26 +21,26 @@ body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 "Noto Sans K
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
 header.top{background:var(--board);color:var(--chalk);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;padding-block:30px 26px;position:relative}
-.eyebrow{font-family:"Gowun Dodum",sans-serif;font-size:17px;color:var(--sub);margin:0 0 4px}
+.eyebrow{font-family:"Gowun Dodum",sans-serif;font-size:17px;color:var(--accent);margin:0 0 4px}
 h1{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(32px,4.6vw,48px);line-height:1.1;margin:0 0 12px;text-wrap:balance;color:var(--ink)}
 .lead{margin:0;color:var(--sub);max-width:60ch;font-size:15.5px}
 .meta{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:18px;align-items:end}
 .meta label.f{color:var(--sub)}
-.meta input,.meta select{background:var(--soft);color:var(--ink);border:1px solid var(--line2);border-radius:8px}
+.meta input,.meta select{background:var(--paper);color:var(--ink);border:1px solid var(--line2);border-radius:8px}
 .meta input{width:104px}
-.desks{width:100%;height:auto;display:block;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:8px}
+.desks{width:100%;height:auto;display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:8px}
 label.f{display:flex;flex-direction:column;font-size:13.5px;color:var(--sub);gap:3px}
 input,select,textarea,button{font:inherit;font-size:16px;color:var(--ink)}
 input,select,textarea{background:var(--paper);border:1px solid var(--line2);border-radius:8px;padding:6px 10px;min-height:42px}
-input:focus,select:focus,textarea:focus{border-color:var(--board2);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--board2) 16%,transparent)}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
 textarea{width:100%;min-height:140px;font-size:15px;line-height:1.5}
 button{min-height:42px;padding:6px 16px;border:1px solid var(--line2);background:var(--paper);border-radius:10px;cursor:pointer;font-weight:500;transition:background .15s,transform .05s}
 button:hover{background:var(--soft)}button:active{transform:translateY(1px)}
-button.pri{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:700}
-button.pri:hover{opacity:.9}
+button.pri{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+button.pri:hover{filter:brightness(.95)}
 button.warn{border-color:var(--red);color:var(--red)}
 :focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-nav.bar{background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 0;z-index:5}
+nav.bar{background:color-mix(in srgb,var(--paper) 92%,var(--hd));backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 0;z-index:5}
 nav.bar .wrap{display:flex;flex-wrap:wrap;gap:6px 6px;align-items:center}
 nav.bar a{color:var(--ink);text-decoration:none;font-size:15px;flex:none;padding:7px 12px 7px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:8px}
 nav.bar a:hover{background:var(--hd)}
@@ -50,7 +50,7 @@ nav.bar a b{display:inline-grid;place-items:center;width:24px;height:24px;border
 main{padding:22px 0 10px}
 section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px clamp(16px,2.4vw,30px) 18px;margin:0 0 22px;box-shadow:0 2px 12px -8px rgba(0,0,0,.06)}
 h2{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:26px;margin:0 0 6px;display:flex;align-items:center;gap:12px}
-h2 .no{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--hd);border:1px solid var(--line2);color:var(--ink);font:700 18px "Noto Sans KR",sans-serif}
+h2 .no{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--sel);border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--accent);font:700 18px "Noto Sans KR",sans-serif}
 h2+.note,h2+p{margin-top:2px}
 h3{font-size:17px;margin:20px 0 8px;font-weight:700}
 .note{font-size:14px;color:var(--sub);margin:6px 0}
@@ -59,10 +59,10 @@ h3{font-size:17px;margin:20px 0 8px;font-weight:700}
 .upl>div{border:1px dashed var(--line2);border-radius:12px;padding:14px 16px;background:var(--soft)}
 .upl h3{margin:0 0 4px}
 .cstat{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:6px 0 4px}
-.cs{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--paper);display:flex;flex-direction:column;gap:2px;position:relative}
+.cs{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--soft);display:flex;flex-direction:column;gap:2px;position:relative}
 .cs b{font-size:16px}.cs span{font-size:13px;color:var(--sub)}
-.cs.ok{border-color:var(--line2);background:var(--soft)}.cs.ok b::after{content:" ✓";color:var(--board2)}
-.cs.no{border-style:dashed;color:var(--off)}.cs.no b{color:var(--sub)}
+.cs.ok{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--sel)}.cs.ok b::after{content:" ✓";color:var(--accent)}
+.cs.no{border-style:dashed;color:var(--off);background:var(--page)}.cs.no b{color:var(--sub)}
 .cs button{position:absolute;right:6px;top:6px;min-height:28px;padding:0 8px;font-size:12px;border-radius:8px}
 .upl .msg:empty{display:none}.upl input[type=file]{border:0;padding:0;min-height:auto;background:transparent}
 .upl input[type=file]::file-selector-button{font:inherit;border:1px solid var(--line2);border-radius:8px;background:var(--paper);padding:8px 14px;margin-right:10px;cursor:pointer}
@@ -79,18 +79,18 @@ td.l{text-align:left}td.n{text-align:right;font-variant-numeric:tabular-nums}
 .roster thead th{position:sticky;top:0;z-index:1}
 .roster td{padding:0;white-space:nowrap}.roster td select{min-width:64px}.roster td select[data-f=sex]{min-width:58px}
 .roster td input,.roster td select{border:0;border-radius:0;width:100%;min-height:38px;background:transparent;text-align:center}
-.roster td input:focus,.roster td select:focus{box-shadow:inset 0 0 0 2px var(--board2)}
+.roster td input:focus,.roster td select:focus{box-shadow:inset 0 0 0 2px var(--accent)}
 .roster tbody tr:nth-child(even) td{background:var(--soft)}
 .roster td input.nm{text-align:left;min-width:80px}.roster td input.nt{text-align:left;min-width:170px}
 .roster .gchk{display:grid;grid-template-columns:max-content max-content;gap:2px 10px;padding:4px 10px;font-size:13px;text-align:left}
 .roster .gchk label{display:flex;align-items:center;gap:4px;white-space:nowrap;cursor:pointer}
-.roster td .gchk input{flex:none;width:16px;height:16px;min-height:0;padding:0;margin:0;border:0;accent-color:var(--board2);cursor:pointer}
+.roster td .gchk input{flex:none;width:16px;height:16px;min-height:0;padding:0;margin:0;border:0;accent-color:var(--accent);cursor:pointer}
 .roster td button{border:0;min-height:38px;color:var(--sub);font-size:14px;background:transparent}
 .opts{display:flex;flex-wrap:wrap;gap:10px 18px;margin:14px 0}
 .crit{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;margin:8px 0 6px}
-.ck{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper);transition:border-color .15s,background .15s}
-.ck.on{border-color:var(--line2);background:var(--soft)}
-.ck input[type=checkbox]{width:22px;height:22px;min-height:0;margin:0;accent-color:var(--board2);cursor:pointer}
+.ck{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--page);transition:border-color .15s,background .15s}
+.ck.on{border-color:color-mix(in srgb,var(--accent) 42%,var(--line));background:var(--soft)}
+.ck input[type=checkbox]{width:22px;height:22px;min-height:0;margin:0;accent-color:var(--accent);cursor:pointer}
 .ck label{cursor:pointer;font-weight:600;line-height:1.35}.ck small{display:block;color:var(--sub);font-size:13px;font-weight:400;margin-top:2px}
 .ck select{min-height:36px;width:112px;font-size:14px;padding:4px 8px}
 .ck:not(.on) label{color:var(--off)}.ck:not(.on) select{visibility:hidden}
@@ -116,7 +116,7 @@ td.l{text-align:left}td.n{text-align:right;font-variant-numeric:tabular-nums}
 .cl tbody tr.on td{background:var(--sel)}
 .cl tfoot td{border:0;padding:8px;text-align:left;background:var(--soft)}
 .mk{white-space:nowrap;font-size:14px}.mk .w{color:var(--red)}.mk .p{font-size:11px;border:1px solid var(--ink);border-radius:4px;padding:0 3px;margin-left:3px}
-.selbar{border:2px solid var(--yel);border-radius:14px;padding:12px 14px;margin:12px 0;background:var(--sel)}
+.selbar{border:2px solid var(--accent);border-radius:14px;padding:12px 14px;margin:12px 0;background:var(--sel)}
 .selbar[hidden]{display:none}
 .selbar dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:2px 10px;margin:8px 0;font-size:15px}.selbar dt{color:var(--sub)}.selbar dd{margin:0}
 .legend{font-size:14px;color:var(--sub)}
@@ -315,7 +315,7 @@ function migrate(o){
  o.pending??=[];o.spSize??='';o.curK??='';o.method??='종합 고려 배치';o.sexMode??='남녀 구분하여 배치';o.leaveLast??=false;o.assign??={};o.pin??={};return o}
 function save(){try{localStorage.setItem(GK(S.grade),JSON.stringify(S));localStorage.setItem(CUR,String(S.grade))}catch(e){}}
 function readG(g){try{const o=JSON.parse(localStorage.getItem(GK(g)));return o&&Array.isArray(o.students)?o:null}catch(e){return null}}
-function freshG(g){return Object.assign(sample(),{grade:g,year:S?S.year:2027,K:4,students:[],conds:[],pending:[],assign:{},pin:{},sample:false,curK:''})}
+function freshG(g){return{year:S?S.year:2027,grade:g,K:4,nm:S?S.nm:'가',students:[],conds:[],crit:defCrit(),cap:'',spSize:'',method:'종합 고려 배치',sexMode:'남녀 구분하여 배치',leaveLast:false,assign:{},pin:{},pending:[],curK:'',sample:false}}
 const LV={'상':3,'중':2,'하':1,'기초학력부진':0};
 const GD=['주의산만','과잉행동','부모예민','정원 외'];
 const GDRX=[/주의\s*산만|산만/,/과잉\s*행동/,/(학)?부모\s*예민|학부모\s*민원/,/정원\s*외/];
@@ -354,9 +354,8 @@ function sizePlan(st,K){
   if(customSp<1)return{bad:'특수학생 있는 반 인원을 1 이상으로 넣어 주세요.'};
   const mO=(n-customSp*nSp)/(K-nSp);
   if(mO<1)return{bad:`특수학생 반 ${nSp}개를 ${customSp}명으로 하면 남는 학생이 모자랍니다.`};
-  return{spT:customSp,mO,nSp,lo:Math.floor(mO),hi:Math.ceil(mO),auto:false}
+  return{spT:customSp,mO,nSp,lo:Math.floor(mO),hi:Math.ceil(mO),spLo:customSp,spHi:customSp,auto:false}
  }
- // 기본: 일반 반 기준 인원 b, 특수학생 반은 자동으로 b-1명 (n = K*b - nSp => b = (n + nSp)/K)
  const base=(n+nSp)/K,spT=base-1;
  if(spT<1||base<1)return{bad:`특수학생 있는 반 인원을 1명 적게 맞추기에는 전체 인원(${n}명)이 적습니다.`};
  return{spT,mO:base,nSp,lo:Math.floor(base),hi:Math.ceil(base),spLo:Math.floor(spT),spHi:Math.ceil(spT),auto:true}
@@ -560,7 +559,6 @@ const keyOf=s=>[String(s.cls),String(s.no),s.name];
 const toPend=c=>{const A=byId(c.a),B=byId(c.b);return A&&B?{t:c.t,a:keyOf(A),b:keyOf(B),why:c.why}:null};
 function resolvePending(){
  const st=live(),left=[];let n=0;
- // 명단 안의 분리(1반 오민주), 함께(3반 김해솔) 문구도 아직 미연결이면 pending에 큐잉
  st.forEach(s=>{
   extractTextConds(s).forEach(x=>{
    const B=matchStu(st,x.b.map(H));
@@ -712,7 +710,7 @@ function drawDesks(){
   g+=`<g transform="translate(${ox.toFixed(1)},${oy.toFixed(1)}) scale(${sc.toFixed(3)})">`;
   g+=`<text x="110" y="16" text-anchor="middle" style="font:22px 'Gowun Dodum',sans-serif;fill:var(--ink)">${cn(k)}</text>`;
   for(let r=0;r<2;r++)for(let c=0;c<3;c++){const x=10+c*72,y=34+r*54,dl=((k*6+r*3+c)*45)%900;
-   g+=`<g class="d" style="animation-delay:${dl}ms"><circle cx="${x+28}" cy="${y+4}" r="9" style="fill:var(--paper);stroke:var(--line2);stroke-width:1.5"/><rect x="${x}" y="${y+12}" width="56" height="26" rx="5" style="fill:${kc(k)}"/><rect x="${x}" y="${y+12}" width="56" height="6" rx="3" style="fill:#fff;opacity:.35"/><rect x="${x+16}" y="${y+40}" width="24" height="6" rx="2" style="fill:${kc(k)};opacity:.55"/></g>`}
+   g+=`<g class="d" style="animation-delay:${dl}ms"><circle cx="${x+28}" cy="${y+4}" r="9" style="fill:var(--soft);stroke:var(--line2);stroke-width:1.5"/><rect x="${x}" y="${y+12}" width="56" height="26" rx="5" style="fill:${kc(k)}"/><rect x="${x}" y="${y+12}" width="56" height="6" rx="3" style="fill:#fff;opacity:.35"/><rect x="${x+16}" y="${y+40}" width="24" height="6" rx="2" style="fill:${kc(k)};opacity:.55"/></g>`}
   g+='</g>'}
  $('#desks').innerHTML=g}
 $('#crit').addEventListener('change',e=>{const k=e.target.dataset.on,w=e.target.dataset.w;if(k)S.crit[k].on=e.target.checked;if(w)S.crit[w].w=+e.target.value;save();renderCrit();renderResult();msg('#runMsg','기준을 바꿨습니다. 반편성 실행이나 다듬기를 다시 누르세요.')});
@@ -827,7 +825,7 @@ async function saveFile(name,data,at='#exMsg'){
 $('#copyTsv').onclick=async()=>{try{await navigator.clipboard.writeText(tsv());msg('#exMsg','복사했습니다. 엑셀에서 붙여넣으세요.')}catch(e){const d=$('#tsvOut');d.closest('details').open=true;d.select();msg('#exMsg','자동 복사가 막혀 있습니다. 펼쳐진 칸의 내용을 직접 복사해 주세요.',1)}};
 $('#dlCsv').onclick=()=>saveFile(`${S.year}_grade${S.grade}_class_assignment.csv`,'﻿'+rows().map(r=>r.map(x=>{x=String(x??'');return/[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x}).join(',')).join('\r\n'));
 $('#dlJson').onclick=()=>saveFile(`${S.year}_grade${S.grade}_class_assignment_work.json`,JSON.stringify(S));
-$('#ldJson').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!Array.isArray(o.students))throw 0;S=migrate(Object.assign(sample(),o));if(!GRADES.includes(+S.grade))S.grade=6;S.sample=false;hist=[];sel=null;save();renderAll();msg('#exMsg','작업 파일을 불러왔습니다.')}catch(_){msg('#exMsg','작업 파일 형식이 맞지 않습니다.',1)}e.target.value=''};
+$('#ldJson').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!Array.isArray(o.students))throw 0;S=migrate(Object.assign(freshG(6),o));if(!GRADES.includes(+S.grade))S.grade=6;S.sample=false;hist=[];sel=null;save();renderAll();msg('#exMsg','작업 파일을 불러왔습니다.')}catch(_){msg('#exMsg','작업 파일 형식이 맞지 않습니다.',1)}e.target.value=''};
 $('#dlTpl').onclick=async()=>{
  const g=(+S.grade||6)-1,n=+S.curK;if(!n){msg('#xMsg','맨 위의 현재 학년 반 수를 먼저 넣어 주세요. 그 수만큼 반별 시트를 만듭니다.',1);$('#curK').focus();return}
  msg('#xMsg','교육청 양식을 만드는 중…');try{await loadExcelJS()}catch(e){msg('#xMsg','엑셀 만들기 도구를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.',1);return}
@@ -911,7 +909,7 @@ function gradeOpts(){$('#grade').innerHTML=GRADES.map(g=>{const o=g==S.grade?S:r
  return`<option value="${g}"${g==S.grade?' selected':''}>${g}학년 (지금 ${g-1}학년)${n&&!(o.sample)?` · ${n}명`:''}</option>`}).join('')}
 $('#grade').onchange=e=>{const g=+e.target.value;if(g==S.grade)return;save();const o=readG(g);
  S=o?migrate(o):freshG(g);S.grade=g;hist=[];sel=null;lastBackup=null;$('#undoUp').hidden=true;save();renderAll();
- if(o&&!Object.keys(S.assign).length&&live().length>=S.K)optimize(false);
+ if(live().length>=S.K&&!Object.keys(S.assign).length)optimize(false);
  ['#xMsg','#runMsg','#exMsg'].forEach(x=>msg(x,''));msg('#xMsg',o?`${g}학년 편성 자료를 불러왔습니다.`:`${g}학년은 아직 자료가 없습니다. 맨 위의 현재 학년 반 수를 넣고 반별 기초자료를 올려 주세요.`);
  scrollTo({top:0})};
 $('#nm').onchange=e=>{S.nm=e.target.value;save();drawDesks();renderRoster()};
